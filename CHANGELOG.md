@@ -7,6 +7,9 @@ follow [Semantic Versioning](https://semver.org/). Each release's notes are also
 
 ## [Unreleased]
 
+### Changed
+- **Snaglist does nothing while the page is hidden.** The two watchers that notice a change of address in a single-page app (one while it keeps the trail, one while it records) now skip their check while the browser tab is hidden. Nothing changes while the tab is showing.
+
 ### Added
 - **A second demo: Snaglist inside Starboard.**
   [demo-starboard.html](https://themightytrex.github.io/snaglist/demo-starboard.html) is the Starboard dashboard with
