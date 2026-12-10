@@ -134,8 +134,8 @@ short summary written for AI tools.
 ## Part of a family
 
 Snaglist began as the UX notes tool in the [design system](https://github.com/TheMightyTRex/design-system) shared by
-[Storyarr](https://github.com/TheMightyTRex/storyarr) and [Starboard](https://github.com/TheMightyTRex/starboard). It
-uses the design tokens when a page has them.
+[Starboard](https://github.com/TheMightyTRex/starboard) and its plug-ins. It uses the design tokens when a page has
+them, and Starboard offers it as Send feedback.
 
 ## Licence
 

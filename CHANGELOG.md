@@ -8,6 +8,7 @@ follow [Semantic Versioning](https://semver.org/). Each release's notes are also
 ## [Unreleased]
 
 ### Changed
+- **Documentation brought up to date (10 December 2026).** The README no longer names Storyarr, which was retired on 11 November 2026, and the host and update topics show version 0.6.0 in their examples (they said 0.4.0). The help pictures are still from 0.4.0 and wait for a retake.
 - **Snaglist does nothing while the page is hidden.** The two watchers that notice a change of address in a single-page app (one while it keeps the trail, one while it records) now skip their check while the browser tab is hidden. Nothing changes while the tab is showing.
 
 ### Added
