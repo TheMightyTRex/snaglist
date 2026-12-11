@@ -24,7 +24,7 @@ with your phone, and the phone opens the same new GitHub issue, filled in, for y
 2. Point your phone's camera at the code, then open the link it finds. The new issue opens with the title,
    the report and the labels filled in.
 
-   ![Show as a QR code shows Scan it with your phone's camera to open the report there, the QR code, outlined as step 2, It holds the whole report, and the link as text, with the buttons Copy the link, Download as JSON and Back.](../images/qr-code.png)
+   ![Show as a QR code shows Scan it with your phone's camera to open the report there, the QR code, outlined as step 2, It holds the report without its technical details, and the link as text, with the buttons Copy the link, Download as JSON and Back.](../images/qr-code.png)
 
 3. Read the issue on your phone, then post it.
 4. On the computer, select **Back** to return to **What is sent**, or close the window.

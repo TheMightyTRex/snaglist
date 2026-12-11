@@ -23,13 +23,13 @@ page you go to, and any errors along the way. Then you describe what went wrong.
    - To throw the steps away and begin again, select **Start again**.
    - To stop without sending anything, select **Cancel**.
 
-   ![The recording bar shows a red dot and Recording: 6 steps. The last step is an error on the page. The buttons are Pause, Stop and describe, Start again and Cancel.](../images/recorder-recording.png)
+   ![The recording bar shows a red dot and Recording: 7 steps. The last step is an error on the page. The buttons are Pause, Stop and describe, Start again and Cancel.](../images/recorder-recording.png)
 
 5. When the problem has happened, select **Stop and describe**. The form opens with your recorded steps.
 6. Select **Recorded steps** to check them, then say what happened and what you expected, and choose
    **How bad is it**.
 
-   ![The form shows Something is broken and A series of steps, the Recorded steps list opened with its 6 steps, and boxes for What happened and What you expected.](../images/form-steps.png)
+   ![The form shows Something is broken and A series of steps, the Recorded steps list opened with its 7 steps, and boxes for What happened and What you expected.](../images/form-steps.png)
 
 7. Select **Review what is sent**, then read [Check what is sent, then send it](check-what-is-sent.md).
 
