@@ -53,7 +53,7 @@ the site as normal. **Pause**, **Start again** and **Stop and describe** are on 
 select, change and send, the pages they go to, and any errors or failed requests, but never what they type. The
 recording carries on across pages in the same tab.
 
-![The recording bar shows a red dot and Recording: 6 steps, the last step, and the buttons Pause, Stop and describe, Start again and Cancel.](docs/images/recorder-recording.png)
+![The recording bar shows a red dot and Recording: 7 steps, the last step, and the buttons Pause, Stop and describe, Start again and Cancel.](docs/images/recorder-recording.png)
 
 ## Check a page for accessibility problems
 
@@ -62,7 +62,7 @@ choose. Each problem says why it matters and how to fix it, with code before and
 page and report it on its own or with the rest. [Fix common accessibility
 problems](https://themightytrex.github.io/snaglist/help/topics/fix-common-accessibility-problems.html) has every fix.
 
-![The Accessibility check window lists 7 problems found on the demo. The first, Pictures with no text alternative, is open, with why it matters, how to fix it, the code before and after, and the buttons Show on the page and Report this.](docs/images/check-results.png)
+![The Accessibility check window lists 6 problems found on the demo. The first, Pictures with no text alternative, is open, with why it matters, how to fix it, the code before and after, and the buttons Show on the page and Report this.](docs/images/check-results.png)
 
 ## Add it
 

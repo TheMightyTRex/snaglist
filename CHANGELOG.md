@@ -8,7 +8,8 @@ follow [Semantic Versioning](https://semver.org/). Each release's notes are also
 ## [Unreleased]
 
 ### Changed
-- **Documentation brought up to date (10 December 2026).** The README no longer names Storyarr, which was retired on 11 November 2026, and the host and update topics show version 0.6.0 in their examples (they said 0.4.0). The help pictures are still from 0.4.0 and wait for a retake.
+- **Help pictures retaken (11 December 2026).** All 13 pictures that the help topics and the README use now show Snaglist 0.6.0: the current report type names, the shorter privacy sentence, the Mica colours, 7 recorded steps and the 6 accessibility rules that find a problem on the demo. The two QR pictures and the offline picture again have a red outline and step number on the part the text describes. The alt text counts match.
+- **Documentation brought up to date (10 December 2026).** The README no longer names Storyarr, which was retired on 11 November 2026, and the host and update topics show version 0.6.0 in their examples (they said 0.4.0). The help pictures were retaken the next day (next entry).
 - **Snaglist does nothing while the page is hidden.** The two watchers that notice a change of address in a single-page app (one while it keeps the trail, one while it records) now skip their check while the browser tab is hidden. Nothing changes while the tab is showing.
 
 ### Added
