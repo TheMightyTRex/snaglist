@@ -2,7 +2,7 @@
 <!-- help: dev / build -->
 
 Snaglist runs inside other people's websites and sends what it finds to GitHub, an email or the site's own
-server. So it must never carry away what someone entered or who they are, never let the page or a link change
+server. It must never carry away what someone entered or who they are. It must never let the page or a link change
 what it sends, and never put the site at risk. This page says how it does that, what the security check in
 November 2026 found and fixed, and which tests pass today.
 
@@ -34,8 +34,8 @@ Latest results: 8 November 2026.
 
 ## The security check, November 2026
 
-Snaglist 0.3.1 was checked in three ways: the free scanners in [Security scans](#security-scans), an independent code review by a reviewer who
-had not read the scan results, and new tests in a real browser for every real finding. No high or critical
+Snaglist 0.3.1 was checked with the free scanners in [Security scans](#security-scans) and an independent review by someone who
+had not read the scan results. Every real finding also got new tests in a real browser. No high or critical
 problems were found. 14 medium or low problems were real; all are fixed, and each fix has a test that
 failed before it and passes now.
 
@@ -58,7 +58,7 @@ failed before it and passes now.
 
 **Also changed**
 - The review window's privacy statement no longer says no personal information is kept, because the page title
-  and the text on the page are copied as they are. It says what is left out, and asks people to check the rest.
+  and page text are copied as they are. It says what is left out, and asks people to check the rest.
 - The test and screenshot tools serve only the files git would publish, so `.git` and `.private-words` are never
   on offer, even on this computer.
 - `tools/check-private.sh` stops if it cannot find the repository (ShellCheck).
@@ -74,10 +74,10 @@ failed before it and passes now.
 - **Answers are kept in the tab's session storage while a recording runs**, so they survive going to another
   page. They are cleared when the recording stops, is cancelled or Snaglist is removed.
 - **The demo and set-up pages on GitHub Pages** have no content security policy, frame or content type headers,
-  because GitHub Pages cannot set them, and they load the design system's style sheets without a hash, because
+  because GitHub Pages cannot set them. They load the design system's style sheets without a hash, because
   those change with each design system update. Nothing from a visitor is written into the pages as HTML, and
   they hold nothing worth tricking anyone into.
-- **Snaglist's window is an open shadow root**, so the page's own scripts can read what is entered in Snaglist's
+- **Snaglist's window is an open shadow root**. The page's own scripts can read what is entered in Snaglist's
   form, as they can for any part of the page. A site that records sessions should leave Snaglist out of them.
 
 ## Security tests and results
@@ -134,14 +134,14 @@ The tests for messages, the renamed report types and the design system's rules r
 On 8 November 2026, TheMightyTRexUK scanned a code from the demo with a real phone, and the phone opened the
 new GitHub issue, filled in.
 
-The journeys in `tools/screenshots.sh` go through every main path in a real browser (one part, a recording, a
-suggestion, a phone in dark mode, the accessibility check, the demo's display settings, the set-up tool, and
-the QR code, offline and in dark mode) and retake the pictures in the help.
+The journeys in `tools/screenshots.sh` go through every main path in a real browser and retake the pictures in the help.
+The paths are one part, a recording, a suggestion, a phone in dark mode, the accessibility check, the demo's display
+settings and the set-up tool. They also cover the QR code, offline and in dark mode.
 
 ## Security scans
 
 `tools/security-scan.sh` runs the free scanners, all in Docker from pinned images. `--full` adds an active ZAP
-scan and CodeQL. ZAP scans a throwaway copy of the pages on a private Docker network with no way out, so it can
+scan and CodeQL. ZAP scans a throwaway copy of the pages on a private Docker network with no way out. It can
 never reach other apps on the same computer. Snaglist has no server, sign-in or Docker image, so there is no
 signed-in scan, image scan or Hadolint.
 
@@ -157,8 +157,8 @@ signed-in scan, image scan or Hadolint.
 | CodeQL | GitHub's JavaScript security and quality queries, run here | 4: the table escaping (real, fixed, SEC-19, counted as one finding for its two lines), an unused list (removed), and the demo's Break something button, which fails on purpose | 0 real |
 
 **On GitHub**, from 3 November 2026: CodeQL code scanning (JavaScript and Python, extended queries) runs on
-every push, and secret scanning and push protection are on. The first CodeQL scan on GitHub, after the fixes,
-raised 0 alerts, and secret scanning found nothing. Private vulnerability reporting is on too. Before that, CodeQL was run here with the same engine.
+every push. Secret scanning, push protection and private vulnerability reporting are on. The first CodeQL scan on GitHub, after the fixes,
+raised 0 alerts, and secret scanning found nothing. Before that, CodeQL was run here with the same engine.
 
 ## Not tested yet
 

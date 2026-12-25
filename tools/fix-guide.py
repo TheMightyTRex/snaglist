@@ -23,8 +23,8 @@ out = ["""[Help centre](../README.md) · Accessibility
 Reference
 
 How to fix each problem Snaglist's accessibility check finds, with code before and after. Seven of them are
-broken on purpose on the [demo page](https://themightytrex.github.io/snaglist/), under **Accessibility problems
-to find** and in the line of faint text, so you can try the check and the fix.
+broken on purpose on the [demo page](https://themightytrex.github.io/snaglist/), so you can try the check and the fix. They are under **Accessibility problems
+to find** and in the line of faint text.
 
 To have an AI assistant fix them for you, use the prompt **Fix the accessibility problems Snaglist found** in
 [Prompts for AI assistants](../AI-PROMPTS.md).

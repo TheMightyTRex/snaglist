@@ -1495,7 +1495,7 @@
       before: '<button><svg>…</svg></button>', after: '<button aria-label="Close the menu"><svg aria-hidden="true">…</svg></button>',
       find: () => all("button, a[href], [role=button], [role=link], [role=menuitem], [role=tab]").filter((el) => visible(el) && !named(el)) },
     { id: "field-label", name: "Fields with no label", wcag: "1.3.1 Info and relationships, 3.3.2 Labels or instructions", level: "A", impact: "critical",
-      why: "People using a screen reader or voice control cannot tell what to enter, and a placeholder disappears as soon as they start entering text.",
+      why: "People using a screen reader or voice control cannot tell what to enter. A placeholder also disappears as soon as they start entering text.",
       fix: "Give every field a visible label joined to it with for and id.",
       before: '<input type="email" placeholder="Email">', after: '<label for="email">Email</label>\n<input type="email" id="email" autocomplete="email">',
       find: () => all("input:not([type=hidden]):not([type=submit]):not([type=button]):not([type=reset]):not([type=image]), select, textarea")
@@ -1520,7 +1520,7 @@
       } },
     { id: "target-size", name: "Controls smaller than 24 by 24 pixels", wcag: "2.5.8 Target size (minimum)", level: "AA", impact: "moderate",
       why: "Small targets are often missed by people with tremors, on touch screens, and by anyone in a hurry.",
-      fix: "Make buttons, links in menus and other controls at least 24 by 24 pixels (44 is better), or leave space around them.",
+      fix: "Make buttons, menu links and other controls at least 24 by 24 pixels (44 is better), or leave space around them.",
       before: '<button class="icon">⚙</button>  /* 18 × 18 */', after: '.icon { min-width: 44px; min-height: 44px; }',
       find: () => all("button, [role=button], input[type=checkbox], input[type=radio], select, a[href]")
         .filter((el) => { if (!visible(el)) return false;
@@ -1557,7 +1557,7 @@
       before: '<meta name="viewport" content="width=device-width, user-scalable=no">', after: '<meta name="viewport" content="width=device-width, initial-scale=1">',
       find: () => all("meta[name=viewport]").filter((m) => /user-scalable\s*=\s*(no|0)|maximum-scale\s*=\s*(1(\.0)?|0\.\d)\b/i.test(m.content)) },
     { id: "tab-order", name: "Tab order changed by tabindex", wcag: "2.4.3 Focus order", level: "A", impact: "serious",
-      why: "A tabindex greater than 0 makes keyboard focus jump around the page in an order that does not match the order on the page.",
+      why: "A tabindex greater than 0 makes keyboard focus jump around in an order that does not match the order on the page.",
       fix: "Use tabindex=\"0\" or none, and put elements in the order they should be reached.",
       before: '<button tabindex="3">Save</button>', after: '<button>Save</button>',
       find: () => all("[tabindex]").filter((el) => +el.getAttribute("tabindex") > 0) },

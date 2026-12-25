@@ -5,8 +5,8 @@
 
 How-to
 
-The set-up tool asks what you want Snaglist to do on your site. Then it gives you the files, the code, where each piece
-goes, and one prompt that has an AI assistant add it all in one go.
+The set-up tool asks what you want Snaglist to do on your site. Then it gives you the files, the code and where each piece
+goes. It also gives one prompt that has an AI assistant add it all in one go.
 
 ## Steps
 

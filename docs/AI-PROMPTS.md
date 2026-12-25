@@ -1,8 +1,8 @@
 # Prompts for AI assistants
 <!-- help: dev / build -->
 
-These prompts work with any AI assistant that can read and change your project's files, such as Claude, ChatGPT, Gemini,
-Copilot, Cursor, Windsurf, Replit or Lovable. Copy the text between "Copy from here" and "Copy to here". Paste it into
+These prompts work with any AI assistant that can read and change your project's files. Examples are Claude, ChatGPT, Gemini,
+Copilot, Cursor, Windsurf, Replit and Lovable. Copy the text between "Copy from here" and "Copy to here". Paste it into
 your assistant and answer its questions.
 
 Every prompt tells the assistant to check with you before it changes anything, and to say what it changed.
