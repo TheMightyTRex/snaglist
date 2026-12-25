@@ -1,0 +1,3 @@
+# Genuine exceptions to the verbose check: file, tab, regular expression, tab, reason.
+snaglist.js	What would you like to be able to do	On-screen field label, shown in the help pictures and copied exactly in the help
+docs/HOW-THIS-HELP-IS-WRITTEN.md	Never say how difficult something is \(just, simply	The rule quotes the banned words, not filler

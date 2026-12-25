@@ -21,7 +21,7 @@ They check exactly what will be sent. Then they send it as a GitHub issue, an em
 ![The Send feedback window. Report a problem lists Something is broken, Confusing to use, Display problem, Does not work with my tools or needs, Slow and Words are wrong. Make a suggestion lists A new feature, Make something better and Something else. Check the page offers Check this page for accessibility problems. What do you want to show offers One thing on the page, A series of steps, and Describe it in words.](docs/images/choose.png)
 
 - **One file, no libraries:** about 129 KB, or 41 KB when your server compresses it. No build step.
-- **One script tag to add, nothing left when removed:** you add one script tag, or the [set-up tool](https://themightytrex.github.io/snaglist/configure.html) writes the code and one prompt for your AI assistant. Removing the tag leaves nothing behind.
+- **One script tag to add, nothing left when removed:** the [set-up tool](https://themightytrex.github.io/snaglist/configure.html) writes the code and one prompt for your AI assistant. Removing the tag leaves nothing behind.
 - **Anonymous by design:** never what people type, no cookies, no query strings; emails, phone numbers,
   addresses and keys are replaced. People are shown the whole report before it goes, and can take parts out.
 - **Accessible:** keyboard first, 44px targets, a visible focus ring, reduced motion, forced colours, and it

@@ -42,7 +42,7 @@ from their own GitHub account, so no key is ever put in your page.
   with a QR code](send-a-report-with-a-qr-code.md).
 - The people reporting need a GitHub account. For reports from anyone, read
   [Send reports to your own server](send-reports-to-your-own-server.md).
-- Very long reports do not fit in a web address. Snaglist then puts the report on the clipboard and says so.
+- The longest reports do not fit in a web address. Snaglist then puts the report on the clipboard and says so.
 
 ## Find out more
 

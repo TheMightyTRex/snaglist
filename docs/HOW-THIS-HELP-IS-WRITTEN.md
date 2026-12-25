@@ -1,7 +1,7 @@
 # How this help is written
 
 For anyone adding to or changing the help centre. Every article is a topic or a guide, follows the writing
-rules in this guide and is listed in the [help centre home](README.md). It follows the
+rules here and is listed in the [help centre home](README.md). It follows the
 [design system](https://github.com/TheMightyTRex/design-system)'s content design guide (`docs/CONTENT-DESIGN.md`)
 and help writing guide (`docs/HELP-WRITING.md`); where they differ, they win.
 
@@ -63,8 +63,10 @@ wrong. Every topic sits in one area, named on its first line.
 The help centre on the web follows the design system's standard
 ([help writing guide, section 11](https://github.com/TheMightyTRex/design-system/blob/main/docs/HELP-WRITING.md#11-the-help-centre-standard)).
 The second line of every article says where its side menu lists it: `<!-- help: <area> / <group> -->`, such as
-`<!-- help: fix / problems -->`. `help-centre.json` holds the groups, the journey, the newest thing and the problem
-solver. Every troubleshooting topic starts with a flow chart in a `flow` block, straight after its opening sentences.
+`<!-- help: fix / problems -->`. The file `help-centre.json` holds the groups, the journey, the newest thing and the problem
+solver.
+
+Every troubleshooting topic starts with a flow chart in a `flow` block, straight after its opening sentences.
 Each numbered answer is a section of its own.
 
 ## Writing rules
@@ -76,9 +78,12 @@ Each numbered answer is a section of its own.
 4. No positions: name the control, never "top right".
 5. On-screen labels are copied exactly from `snaglist.js`, in bold inside steps and in single quotation marks
    elsewhere: "the 'Send feedback' button". Double quotation marks are for words people say or enter.
-5a. Never say how difficult something is (just, simply, easy, complex): give the step count or time instead.
-5b. No promises about timing and no plans. Name a limitation as a fact.
-5c. No "see" or "look", no "above" or "below": name the section or control.
+
+   5a. Never say how difficult something is (just, simply, easy, complex): give the step count or time instead.
+
+   5b. No promises about timing and no plans. Name a limitation as a fact.
+
+   5c. No "see" or "look", no "above" or "below": name the section or control.
 6. Sentences under 25 words, paragraphs of two to four sentences, active voice, "you".
 7. Commands go in their own fenced block, one command per block, with what it does in the sentence before.
 8. Links name their destination. A link that leaves the help says "(opens in a new tab)".

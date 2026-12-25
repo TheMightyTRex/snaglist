@@ -6,8 +6,8 @@
 Reference
 
 How to fix each problem Snaglist's accessibility check finds, with code before and after. Seven of them are
-broken on purpose on the [demo page](https://themightytrex.github.io/snaglist/), under **Accessibility problems
-to find** and in the line of faint text, so you can try the check and the fix.
+broken on purpose on the [demo page](https://themightytrex.github.io/snaglist/), so you can try the check and the fix. They are under **Accessibility problems
+to find** and in the line of faint text.
 
 To have an AI assistant fix them for you, use the prompt **Fix the accessibility problems Snaglist found** in
 [Prompts for AI assistants](../AI-PROMPTS.md).
@@ -59,7 +59,7 @@ After:
 
 WCAG 1.3.1 Info and relationships, 3.3.2 Labels or instructions, level A. Impact: critical. Rule `field-label`.
 
-**Why it matters:** People using a screen reader or voice control cannot tell what to enter, and a placeholder disappears as soon as they start entering text.
+**Why it matters:** People using a screen reader or voice control cannot tell what to enter. A placeholder also disappears as soon as they start entering text.
 
 **How to fix it:** Give every field a visible label joined to it with for and id.
 
@@ -102,7 +102,7 @@ WCAG 2.5.8 Target size (minimum), level AA. Impact: moderate. Rule `target-size`
 
 **Why it matters:** Small targets are often missed by people with tremors, on touch screens, and by anyone in a hurry.
 
-**How to fix it:** Make buttons, links in menus and other controls at least 24 by 24 pixels (44 is better), or leave space around them.
+**How to fix it:** Make buttons, menu links and other controls at least 24 by 24 pixels (44 is better), or leave space around them.
 
 Before:
 
@@ -202,7 +202,7 @@ After:
 
 WCAG 2.4.3 Focus order, level A. Impact: serious. Rule `tab-order`.
 
-**Why it matters:** A tabindex greater than 0 makes keyboard focus jump around the page in an order that does not match the order on the page.
+**Why it matters:** A tabindex greater than 0 makes keyboard focus jump around in an order that does not match the order on the page.
 
 **How to fix it:** Use tabindex="0" or none, and put elements in the order they should be reached.
 
